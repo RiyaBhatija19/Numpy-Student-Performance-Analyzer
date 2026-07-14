@@ -1,5 +1,14 @@
-# Numpy-Student-Performance-Analyzer
-A beginner-friendly Data Science project built using NumPy to analyze student performance and demonstrate core NumPy concepts.
+# Student Performance Analyzer using NumPy
+
+A beginner-friendly Data Science project built using **Python** and **NumPy** to analyze student performance. This project demonstrates the use of NumPy arrays, statistical operations, indexing, sorting, and basic data analysis techniques.
+
+---
+
+## Version
+
+**Version 1 - Complete**
+
+---
 
 ## Features
 
@@ -13,9 +22,9 @@ A beginner-friendly Data Science project built using NumPy to analyze student pe
 ### Overall Statistics
 - Mean
 - Median
-- Maximum marks
-- Minimum marks
-- Sum of marks
+- Maximum Marks
+- Minimum Marks
+- Total Marks
 - Standard Deviation
 - Variance
 
@@ -23,26 +32,47 @@ A beginner-friendly Data Science project built using NumPy to analyze student pe
 - Total marks of each student
 - Percentage calculation
 - Grade assignment (A+, A, B, C, Fail)
+- Above/Below Class Average
 
 ### Subject-wise Analysis
 - Total marks for each subject
-
-### Topper Analysis
-- Find the topper using `np.argmax()`
+- Average marks for each subject
+- Highest marks in each subject
+- Lowest marks in each subject
+- Highest scorer in each subject
+- Lowest scorer in each subject
 
 ### Ranking
-- Rank all students using `np.argsort()`
+- Overall topper using `np.argmax()`
+- Student ranking using `np.argsort()`
+
+### Pass/Fail Analysis
+- Number of passed students
+- Number of failed students
+
+---
 
 ## NumPy Concepts Used
 
 - NumPy Arrays
-- Array Properties (`shape`, `size`, `ndim`, `dtype`)
-- Aggregate Functions
+- Array Properties (`shape`, `size`, `ndim`, `dtype`, `itemsize`)
+- Statistical Functions
+  - `mean()`
+  - `median()`
+  - `sum()`
+  - `max()`
+  - `min()`
+  - `std()`
+  - `var()`
 - Axis Operations (`axis=0`, `axis=1`)
 - `argmax()`
+- `argmin()`
 - `argsort()`
-- Conditional statements
-- Loops with NumPy arrays
+- Boolean Masking
+- Loops
+- Conditional Statements
+
+---
 
 ## Technologies Used
 
@@ -50,15 +80,24 @@ A beginner-friendly Data Science project built using NumPy to analyze student pe
 - NumPy
 - Jupyter Notebook
 
+---
+
 ## Future Improvements (Version 2)
 
-- Pass/Fail Analysis
-- Above/Below Class Average
-- Subject-wise Highest Scorer
-- Correlation Between Subjects
-- Data Visualization using Matplotlib
-- CSV Dataset Support using Pandas
+- CSV file support
+- Data visualization using Matplotlib
+- Interactive charts
+- More advanced statistical analysis
+- Pandas integration
+
+---
+
+## Author
+
+**Riya Bhatija**
+
+---
 
 ## Status
 
-✅ Version 1 Completed
+**Version 1 Completed**
